@@ -22,6 +22,8 @@ A personal tool that watches Lionel's holdings and a separate watchlist of stock
 ## Module B: Risk dashboard
 - New "Risk Dashboard" tab in the sheet: concentration, single-stock share, defensive share, margin loan, currency exposure, drawdown from peak, monthly snapshots.
 - Thresholds set by Lionel in one editable block.
+- `sheets/risk-dashboard.gs` corrects the margin and single-stock checks and adds currency exposure. It finds rows by label and holds no holdings, balances or limits. To run it: in the sheet, Extensions > Apps Script, paste the file, run `previewRiskDashboard` (logs only), then `applyRiskDashboard`. Then fill in the DBS currency column and the currency limit.
+- Not built yet: monthly snapshots.
 
 ## Source feasibility (to confirm before building)
 - X: official API is paid; scraping is against terms. Alternatives: RSS or news aggregators that quote posts.
@@ -38,5 +40,5 @@ A personal tool that watches Lionel's holdings and a separate watchlist of stock
 ## Open questions
 - Non-holding watchlist tickers.
 - Approve or edit the starter set of sources.
-- Threshold values for Module B.
+- Limit for US$ + HK$ exposure in Module B (the other limits are set in the sheet).
 - Which cloud runner to use for the schedule, and how secrets are stored there.
